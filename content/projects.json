@@ -1,0 +1,288 @@
+[
+  {
+    "id": "mfnet",
+    "title": "MFNet: MRI Tumor Segmentation",
+    "status": "Published research",
+    "featured": true,
+    "categories": [
+      "Medical Imaging",
+      "Machine Learning & Deep Learning",
+      "Clinical AI"
+    ],
+    "summary": "Evaluating nasopharyngeal tumor segmentation at a hospital the model had never seen.",
+    "finding": "67.59% Dice on T1-weighted MRI at the held-out site.",
+    "image": "mfnet.webp",
+    "alt": "Published MFNet architecture, including MRI inputs, frequency-domain mixing, and the segmentation network",
+    "caption": "Li et al., Journal of Cellular and Molecular Medicine (2024), Figure 1. CC BY 4.0.",
+    "tags": [
+      "MRI",
+      "PyTorch",
+      "Domain generalization"
+    ],
+    "question": "Can frequency-domain mixing improve segmentation when scanner and site conditions change?",
+    "data": "The study used manually annotated MRI from 321 patients at two hospitals. Foshan data were used for development and the Anhui hospital was held out for testing.",
+    "workflow": "The research team used a U-Net backbone, mixed frequency-domain magnitude information across MRI inputs, and compared segmentation on the held-out site.",
+    "results": "The paper reported a Dice score of 67.59% for T1-weighted MRI. The reported comparisons are study-specific.",
+    "significance": "Testing on a different hospital helps reveal domain shift that a random within-site split can miss.",
+    "limitations": "The test site was a single hospital and the evaluation used tumor-containing slices. Broader validation would be needed before clinical use.",
+    "contribution": "Equal first author. Contributed data curation, formal analysis, funding acquisition, supervision, and visualization as credited in the paper.",
+    "reproduce": "Start with the authors’ repository and paper implementation section. Obtain any non-public study data from the corresponding authors under the applicable conditions. The separately published NPC dataset alone cannot reproduce the held-out site.",
+    "links": {
+      "Author team’s GitHub": "https://github.com/caozhantao/MFNet",
+      "Paper": "https://doi.org/10.1111/jcmm.18355",
+      "Figure license": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "npc-mri-dataset",
+    "title": "Nasopharyngeal Carcinoma MRI Dataset",
+    "status": "Published dataset",
+    "featured": true,
+    "categories": [
+      "Medical Imaging",
+      "Clinical AI"
+    ],
+    "summary": "A multimodal research dataset with manual tumor annotations across three MRI sequences.",
+    "finding": "831 scans from 277 patients, with manual tumor masks.",
+    "image": "npc-published.webp",
+    "alt": "Published NPC dataset overview with axial MRI, tumor contours, and an outline of data collection and release",
+    "caption": "Li et al., Scientific Data (2025), Figure 1. CC BY 4.0.",
+    "tags": [
+      "MRI",
+      "DICOM",
+      "NIfTI",
+      "ITK-SNAP"
+    ],
+    "question": "What would a reusable dataset for nasopharyngeal tumor segmentation need to include?",
+    "data": "The published release covers 277 patients with primary nasopharyngeal carcinoma. Each case contributes T1-weighted, T2-weighted, and contrast-enhanced T1-weighted MRI.",
+    "workflow": "The team curated the MRI series, delineated tumors, formatted the masks, and documented annotation reliability and dataset structure.",
+    "results": "The release contains 831 scans with manually annotated segmentations and documentation for reuse.",
+    "significance": "Paired images and masks provide a reference for segmentation development and comparison across MRI sequences.",
+    "limitations": "This is an imaging and annotation resource. The cohort and protocol coverage should inform any reuse or validation study.",
+    "contribution": "Equal first author. Contributed labeling, data processing, original drafting, and manuscript review and editing as credited in the paper.",
+    "reproduce": "Use the publisher’s data descriptor and obtain the release directly from Zenodo. Follow the original toolkit for conversion and visualization. This portfolio links to the data provider.",
+    "links": {
+      "Dataset on Zenodo": "https://zenodo.org/records/13131827",
+      "Author team’s GitHub toolkit": "https://github.com/leexxe/NPC-MRISegmentationToolkit",
+      "Paper": "https://doi.org/10.1038/s41597-025-05815-x",
+      "Figure license": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "asr-cognitive-biomarkers",
+    "title": "Speech Recognition and Dementia Biomarkers",
+    "status": "Published research",
+    "featured": true,
+    "categories": [
+      "Clinical AI",
+      "Digital Health & Informatics",
+      "Machine Learning & Deep Learning"
+    ],
+    "summary": "Measuring how transcription errors affect language-based measures of cognitive health.",
+    "finding": "Seven ASR systems had mean word error rates of 22.9%–44.4%.",
+    "tags": [
+      "Python",
+      "ASR",
+      "DementiaBank",
+      "MMSE"
+    ],
+    "question": "How robust are text-derived cognitive biomarkers when conversational systems rely on automatic speech recognition?",
+    "data": "The published study used ADReSS-M speech data with reference transcripts and Mini-Mental State Examination (MMSE) scores.",
+    "workflow": "The team compared seven speech recognizers, evaluated word error rates and subgroup differences, and examined correlations between three language measures and MMSE across transcript sources.",
+    "results": "Mean word error rates ranged from 22.9% to 44.4%. Rates were consistently higher in the dementia group, while measured biomarkers retained significant associations with MMSE across transcript sources in this study.",
+    "significance": "Clinical evaluation needs to examine how recognition errors affect the downstream measure, alongside overall transcription accuracy.",
+    "limitations": "The findings reflect the study corpus, task, and evaluated recognition systems. They do not establish a standalone diagnostic tool.",
+    "contribution": "Coauthor. Prepared speech data workflows, checked participant IDs and splits, helped compare language measures across systems, and documented analysis procedures.",
+    "reproduce": "Use the authors’ linked analysis repository and obtain ADReSS-M data under DementiaBank’s access rules. Do not substitute another speech collection and claim identical reproduction.",
+    "links": {
+      "Author team’s GitHub": "https://github.com/amurphy99/asr-cognitive-biomarkers",
+      "Publication record": "https://scholars.depaul.edu/en/publications/age-inclusive-cognitive-monitoring-in-cuis-how-asr-errors-affect-/",
+      "Paper DOI": "https://doi.org/10.1145/3816046.3816217"
+    },
+    "image": "asr-error.png",
+    "alt": "Mean word error rates for seven speech recognition systems ranged from 22.9% to 44.4%.",
+    "caption": "Chart based on Murphy et al., ACM CUI (2026), Table 3."
+  },
+  {
+    "id": "chest-xray-classification",
+    "title": "Chest X-Ray Classification",
+    "status": "Course research",
+    "categories": [
+      "Medical Imaging",
+      "Machine Learning & Deep Learning",
+      "Clinical AI"
+    ],
+    "summary": "Comparing CNNs, ResNet18, and Vision Transformers in two separate chest radiograph tasks.",
+    "finding": "On the internal RSNA test split, lung-opacity recall was 0.633 for ViT and 0.534 for ResNet18.",
+    "tags": [
+      "PyTorch",
+      "DICOM",
+      "ResNet18",
+      "ViT"
+    ],
+    "question": "How do compact CNNs and pretrained backbones compare across two chest X-ray classification settings?",
+    "data": "The Kermany task used the official 624-image test folder. The RSNA task used an internal test split of 4,003 patients from 26,684 unique IDs.",
+    "workflow": "I preprocessed both datasets, created patient-level RSNA splits, trained models separately by task, and evaluated macro F1, ROC-AUC, and target-class recall.",
+    "results": "ViT reached macro F1 of 0.866 on Kermany and 0.653 on RSNA. On RSNA, lung-opacity recall was 0.633 with ViT and 0.534 with ResNet18.",
+    "significance": "Class-level recall helps reviewers see missed target cases that a single overall metric can obscure.",
+    "limitations": "The two label definitions and test protocols differ. Some CNN Grad-CAM heatmaps emphasized image markers or anatomy outside the lungs, and there was no external clinical validation.",
+    "contribution": "Designed and implemented the course experiments, compared model outputs, and reviewed errors and exploratory heatmaps.",
+    "reproduce": "Use the linked repository for environment setup and source notebooks. Obtain datasets from their providers. Complete the early RSNA baseline preparation sections before the pretrained-backbone notebook. Later baseline analysis refers to original saved artifacts.",
+    "links": {
+      "My GitHub repository": "https://github.com/CHIQiChen/chest-xray-classification",
+      "Kermany data": "https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia",
+      "RSNA challenge data": "https://www.kaggle.com/competitions/rsna-pneumonia-detection-challenge/data"
+    },
+    "image": "rsna-recall.png",
+    "alt": "ViT recall 0.633 and ResNet18 recall 0.534 for lung opacity in the internal RSNA test split.",
+    "caption": "Chart based on the project’s reported internal RSNA test results."
+  },
+  {
+    "id": "lung-cancer-radiomics",
+    "title": "CT Radiomics for EGFR Mutation Status",
+    "status": "Master’s thesis and published research",
+    "categories": [
+      "Medical Imaging",
+      "Machine Learning & Deep Learning",
+      "Clinical AI"
+    ],
+    "summary": "Comparing clinical and imaging features for non-small cell lung cancer radiogenomics.",
+    "finding": "The combined model reached 0.846 AUC on internal validation.",
+    "tags": [
+      "CT",
+      "Radiomics",
+      "Logistic regression",
+      "ROC-AUC"
+    ],
+    "question": "Does combining CT radiomics with clinical factors improve discrimination of EGFR mutation status?",
+    "data": "A single-center retrospective cohort of 151 patients with pathologically confirmed non-small cell lung cancer.",
+    "workflow": "I used manual tumor contours, extracted radiomic features, and compared clinical, radiomics, and combined prediction models using genetic testing as the reference.",
+    "results": "Internal validation AUC was 0.846 for the combined model, 0.831 for radiomics, and 0.742 for the clinical model.",
+    "significance": "The study explored whether CT features add information to conventional clinical variables before treatment.",
+    "limitations": "The cohort was retrospective and single-center. Manual contours and the lack of external validation limit generalizability.",
+    "contribution": "Led the master’s thesis research and was first author on the related 2021 Journal of Clinical Radiology article.",
+    "reproduce": "The portfolio includes only published aggregate metrics. The original clinical data, model development files, and defense materials require institutional and publication clearance before any redistribution.",
+    "links": {},
+    "image": "egfr-auc.png",
+    "alt": "Internal validation AUC was 0.846 combined, 0.831 radiomics, and 0.742 clinical.",
+    "caption": "Chart based on the thesis and 2021 article’s reported internal validation results."
+  },
+  {
+    "id": "county-health-rankings",
+    "title": "County Health Rankings and Life Expectancy",
+    "status": "Course research",
+    "categories": [
+      "Healthcare Analytics",
+      "Digital Health & Informatics"
+    ],
+    "summary": "Exploring how county life expectancy varies across community conditions and rurality.",
+    "finding": "The report observed lower median life expectancy in less favorable community-conditions groups, with substantial overlap.",
+    "tags": [
+      "R",
+      "ggplot2",
+      "FIPS",
+      "Exploratory analysis"
+    ],
+    "question": "How do county-level life expectancy and other health measures vary with community conditions and geography?",
+    "data": "2025 County Health Rankings & Roadmaps national data. The number of counties differs by measure and visualization.",
+    "workflow": "The team joined source tables by FIPS, reviewed missingness, and developed county-level comparisons of life expectancy, unhealthy days, community conditions, and rurality.",
+    "results": "Median life expectancy declined across less favorable community-conditions groups in the report. Adjacent groups overlapped substantially.",
+    "significance": "County-level variation can inform questions about where to investigate place-based differences in health.",
+    "limitations": "The analysis is descriptive and ecological. County-level patterns do not establish causation or predict outcomes for individuals.",
+    "contribution": "Contributed data preparation, visualization, and interpretation to a DePaul team project.",
+    "reproduce": "Obtain the 2025 annual national workbook from CHR&R. The local portfolio package includes a clean independent reconstruction of one aggregate analysis based on the report’s method.",
+    "links": {
+      "Source data and documentation": "https://www.countyhealthrankings.org/health-data/methodology-and-sources/data-documentation"
+    },
+    "image": "county-life-expectancy.png",
+    "alt": "County life expectancy distributions decline across less favorable community conditions groups.",
+    "caption": "Independent reanalysis of 2025 CHR&R data. Each box summarizes counties with both measures."
+  },
+  {
+    "id": "multilingual-dementia",
+    "title": "Multilingual Acoustic Features for Dementia Research",
+    "status": "Ongoing research",
+    "categories": [
+      "Machine Learning & Deep Learning",
+      "Clinical AI",
+      "Digital Health & Informatics"
+    ],
+    "summary": "Exploring participant-level evaluation and cross-corpus robustness for acoustic features.",
+    "finding": "Ongoing work on grouped validation and cross-corpus transfer.",
+    "tags": [
+      "Python",
+      "Acoustic features",
+      "Grouped validation"
+    ],
+    "question": "How well do acoustic feature workflows transfer across speech corpora and language settings?",
+    "data": "Work involves controlled research speech collections. Access and reuse depend on each provider’s terms.",
+    "workflow": "The project explores acoustic feature extraction, participant-grouped validation, and cross-corpus checks.",
+    "results": "Ongoing. This overview covers the research question and evaluation approach.",
+    "significance": "Corpus and language effects matter when interpreting speech models across populations.",
+    "limitations": "Differences in recording, task, participant selection, and language may confound cross-corpus comparisons.",
+    "contribution": "Built Python workflows for preparing and extracting acoustic features and helped check leakage and validation design as a graduate research assistant.",
+    "reproduce": "A reproducible release requires collaborator approval and a permitted data-access process. Audio, transcripts, participant metadata, and unpublished performance are excluded from this portfolio.",
+    "links": {},
+    "image": "multilingual-dementia-workflow.png",
+    "alt": "Prepare speech by participant. Extract acoustic features. Evaluate on held-out participants and corpora.",
+    "caption": "Conceptual workflow for ongoing research. No unpublished performance is shown."
+  },
+  {
+    "id": "asthma-risk-modeling",
+    "title": "Asthma Risk Modeling with Synthetic Data",
+    "status": "Course research",
+    "secondary": true,
+    "categories": [
+      "Healthcare Analytics",
+      "Machine Learning & Deep Learning"
+    ],
+    "summary": "A team project comparing models in a synthetic-data workflow.",
+    "finding": "Demonstrates exploratory analysis and model comparison on synthetic inputs.",
+    "tags": [
+      "Python",
+      "Logistic regression",
+      "Tree models"
+    ],
+    "question": "How can a transparent modeling workflow connect exploratory health data analysis to questions about community interventions?",
+    "data": "A synthetic asthma dataset used in a DePaul Health Data Science course.",
+    "workflow": "The team explored demographic, behavioral, and environmental variables and compared logistic regression and tree-based models.",
+    "results": "The project demonstrated a workflow for exploratory analysis, model comparison, and interpretation.",
+    "significance": "Synthetic data are useful for documenting and teaching the analytic workflow.",
+    "limitations": "The data do not support estimates of real-world clinical performance.",
+    "contribution": "Course team member. Contributed to the analysis and reporting.",
+    "reproduce": "The course report, code, and dataset redistribution status require team and course review.",
+    "links": {},
+    "image": "asthma-risk-modeling-workflow.png",
+    "alt": "Inspect synthetic health records. Compare regression and tree models. Review model behavior and limitations.",
+    "caption": "Workflow summary for the DePaul team course project."
+  },
+  {
+    "id": "healthcare-sql",
+    "title": "Healthcare Databases and SQL",
+    "status": "Coursework and independent example",
+    "secondary": true,
+    "categories": [
+      "Digital Health & Informatics",
+      "Healthcare Analytics"
+    ],
+    "summary": "Relational design and reporting patterns for health data workflows.",
+    "finding": "A synthetic example demonstrates validated joins and reporting across a normalized schema.",
+    "tags": [
+      "SQL",
+      "Relational design",
+      "Data quality"
+    ],
+    "question": "How can relational constraints and explicit joins make a health data report easier to review?",
+    "data": "The independent portfolio example uses entirely synthetic rows.",
+    "workflow": "The course work covered relational modeling, Oracle SQL, joins, and procedures. The separate portfolio example uses SQLite to demonstrate keys, modality values, and aggregate reporting.",
+    "results": "The local example runs with Python’s standard library and verifies an aggregate imaging-exam report.",
+    "significance": "Explicit keys and constraints help prevent accidental duplication and invalid reporting inputs.",
+    "limitations": "The example focuses on data organization. It is not a hospital system or an interoperability implementation.",
+    "contribution": "Completed the database coursework and prepared an independent portfolio example.",
+    "reproduce": "Run the smoke test in the local healthcare-sql portfolio package. It uses SQLite and generated examples.",
+    "links": {},
+    "image": "healthcare-sql-workflow.png",
+    "alt": "Define modalities and keys. Join synthetic imaging exams. Validate counts and review status.",
+    "caption": "Workflow for the independent SQLite example."
+  }
+]

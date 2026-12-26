@@ -1,0 +1,107 @@
+[
+  {
+    "title": "Age-Inclusive Cognitive Monitoring in CUIs: How ASR Errors Affect Text-Based Dementia Biomarkers",
+    "authors": [
+      "Andrew Murphy",
+      "Qi Chen",
+      "Kate Irene Forrest",
+      "Casey C. Bennett"
+    ],
+    "venue": "ACM Conference on Conversational User Interfaces",
+    "year": 2026,
+    "role": "Coauthor",
+    "doi": "10.1145/3816046.3816217",
+    "links": {
+      "DePaul publication record": "https://scholars.depaul.edu/en/publications/age-inclusive-cognitive-monitoring-in-cuis-how-asr-errors-affect-/",
+      "Code": "https://github.com/amurphy99/asr-cognitive-biomarkers"
+    }
+  },
+  {
+    "title": "A dataset of primary nasopharyngeal carcinoma MRI with multi-modalities segmentation",
+    "authors": [
+      "Yin Li",
+      "Qi Chen",
+      "Meige Li",
+      "Liping Si",
+      "Yingwei Guo",
+      "Yu Xiong",
+      "Qixing Wang",
+      "Yang Qin",
+      "Ling Xu",
+      "Patrick van der Smagt",
+      "Kai Wang",
+      "Jun Tang",
+      "Nutan Chen"
+    ],
+    "venue": "Scientific Data, 12, 1450",
+    "year": 2025,
+    "role": "Equal first author",
+    "doi": "10.1038/s41597-025-05815-x",
+    "links": {
+      "Paper and supplementary information": "https://www.nature.com/articles/s41597-025-05815-x",
+      "Dataset": "https://zenodo.org/records/13131827",
+      "Code": "https://github.com/leexxe/NPC-MRISegmentationToolkit"
+    }
+  },
+  {
+    "title": "Prediction of Visceral Pleural Invasion in Solid Lung Adenocarcinoma Nodules Based on Decision Tree and Logistic Regression Models",
+    "authors": [
+      "Rui Xu",
+      "Dai Zhang",
+      "Peng Han",
+      "Qianyao Yuan",
+      "Yunhong Qian",
+      "Mengyu Lü",
+      "Qi Chen",
+      "Hong Zhao"
+    ],
+    "venue": "Journal of Clinical Radiology, 44(9), 1642–1649",
+    "year": 2025,
+    "role": "Coauthor",
+    "doi": "10.13437/j.cnki.jcr.2025.09.006",
+    "doi_link": false,
+    "links": {}
+  },
+  {
+    "title": "MFNet: Meta-learning based on frequency-space mix for MRI segmentation in nasopharyngeal carcinoma",
+    "authors": [
+      "Yin Li",
+      "Qi Chen",
+      "Hao Li",
+      "Song Wang",
+      "Nutan Chen",
+      "Ting Han",
+      "Kai Wang",
+      "Qingqing Yu",
+      "Zhantao Cao",
+      "Jun Tang"
+    ],
+    "venue": "Journal of Cellular and Molecular Medicine, 28, e18355",
+    "year": 2024,
+    "role": "Equal first author",
+    "doi": "10.1111/jcmm.18355",
+    "links": {
+      "PubMed": "https://pubmed.ncbi.nlm.nih.gov/38685683/",
+      "Code": "https://github.com/caozhantao/MFNet"
+    }
+  },
+  {
+    "title": "Predicting NSCLC Gene Mutations Using Imaging Morphology, Radiomics, and Clinical Variables",
+    "authors": [
+      "Qi Chen",
+      "Liwei Zou",
+      "Qichun Chen",
+      "Hong Zhao",
+      "Longsheng Wang",
+      "Yaqiong Ge",
+      "Yezhou Yu",
+      "Jin Yang",
+      "Suisheng Zheng"
+    ],
+    "venue": "Journal of Clinical Radiology, 40, 485–490",
+    "year": 2021,
+    "role": "First author · English translation of original title",
+    "doi": "",
+    "links": {}
+  }
+]

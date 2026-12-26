@@ -1,0 +1,85 @@
+{
+  "name": "Qi Chen",
+  "title": "Clinical Researcher | Medical Imaging & Healthcare AI",
+  "location": "Chicago, IL",
+  "github": "https://github.com/CHIQiChen",
+  "linkedin": "https://www.linkedin.com/in/qi-c-922770333/",
+  "intro": "I bring more than a decade of diagnostic radiology experience in China to research in medical imaging, machine learning, and health informatics. I’m interested in whether AI methods address meaningful clinical questions and hold up across patients, sites, and data sources.",
+  "timeline": [
+    [
+      "Graduate Research Assistant",
+      "DePaul University, Chicago, IL",
+      "Jan–Jun 2026",
+      "Prepared speech datasets, built acoustic and text data workflows, and evaluated cognitive biomarkers across transcription sources."
+    ],
+    [
+      "Principal Investigator, Cancer Imaging and Radiomics",
+      "The Second Affiliated Hospital of Anhui Medical University, China",
+      "2021–2025",
+      "Led interdisciplinary cancer imaging work on cohort design, clinical data verification, image curation, and radiomics."
+    ],
+    [
+      "Attending Radiologist and Radiology Resident",
+      "The Second Affiliated Hospital of Anhui Medical University, China",
+      "2009–2022",
+      "Interpreted CT, MRI, and radiographs, assessed image quality, and discussed complex cases with multidisciplinary teams."
+    ]
+  ],
+  "education": [
+    [
+      "M.S. in Health Informatics",
+      "DePaul University",
+      "Expected March 2027 · GPA 4.0/4.0"
+    ],
+    [
+      "Master’s in Imaging and Nuclear Medicine",
+      "Anhui Medical University, China",
+      "2021"
+    ],
+    [
+      "Five-year degree in medicine",
+      "Bengbu Medical College, China",
+      "2009"
+    ]
+  ],
+  "clinical": [
+    [
+      "Diagnostic radiology",
+      "CT, MRI, and X-ray interpretation, protocol awareness, and diagnostic image quality assurance."
+    ],
+    [
+      "Advanced visualization",
+      "3D and vascular reconstruction, image review across sequences, and tumor segmentation."
+    ],
+    [
+      "Clinical research and education",
+      "Cohort definition, PACS and EHR abstraction, annotation review, and multidisciplinary case discussion."
+    ]
+  ],
+  "skills": [
+    [
+      "Programming and data science",
+      "Python, R, SQL, pandas, ggplot2"
+    ],
+    [
+      "Machine learning and deep learning",
+      "PyTorch, scikit-learn, CNNs, vision transformers, model evaluation"
+    ],
+    [
+      "Imaging and visualization",
+      "DICOM, PACS, NIfTI, ITK-SNAP, 3D Slicer, CT radiomics"
+    ],
+    [
+      "Healthcare informatics",
+      "Clinical data curation, relational design, data quality, research reporting"
+    ],
+    [
+      "Statistical analysis",
+      "Regression, ROC analysis, class-specific metrics, exploratory analysis"
+    ],
+    [
+      "Clinical research methodology",
+      "Cohort design, study endpoints, patient-level validation, annotation quality"
+    ]
+  ]
+}
